@@ -1,0 +1,68 @@
+# Byte-compiled / optimized / DLL files
+pycache/
+*.py[cod]
+*$py.class
+
+
+# C extensions
+*.so
+
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+
+# uv and Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+.uv/
+
+
+# Spark / Hadoop / Database artifacts
+spark-warehouse/
+metastore_db/
+derby.log
+checkpoint/
+.lprof events.out.tfevents.
+
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+
+# Environments
+.env
+.venv
+env.bak
+venv.bak
+
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+
+# Operating System
+.DS_Store
+Thumbs.db
